@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_height="wrap_content" android:layout_width="match_parent" android:orientation="vertical" android:paddingBottom="4dp" android:paddingEnd="24dp" android:paddingStart="24dp" android:paddingTop="12dp" xmlns:android="http://schemas.android.com/apk/res/android">
+    <EditText android:hint="@string/hint_ten" android:id="@+id/edtTen" android:importantForAutofill="no" android:inputType="text" android:layout_height="wrap_content" android:layout_width="match_parent"/>
+    <EditText android:hint="@string/hint_mo_ta" android:id="@+id/edtMoTa" android:importantForAutofill="no" android:inputType="text" android:layout_height="wrap_content" android:layout_width="match_parent"/>
+    <EditText android:hint="@string/hint_gia" android:id="@+id/edtGia" android:importantForAutofill="no" android:inputType="number" android:layout_height="wrap_content" android:layout_width="match_parent"/>
+</LinearLayout>
+

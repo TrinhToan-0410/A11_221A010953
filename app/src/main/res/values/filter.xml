@@ -1,0 +1,9 @@
+<resources>
+    <item name="action_loc_gia" type="id" />
+    <string name="loc_gia">Lọc theo giá</string>
+    <string-array name="muc_gia">
+        <item>Tất cả</item>
+        <item>Đến 45.000 đ</item>
+        <item>Trên 45.000 đ</item>
+    </string-array>
+</resources>
