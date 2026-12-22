@@ -1,7 +1,8 @@
 package vn.edu.vhu.ltdd.a11dialog;
 
 /** Lớp mô tả một món ăn. Tách dữ liệu ra khỏi giao diện. */
-public class MonAn {
+public class MonAn implements java.io.Serializable {
+    private static final long serialVersionUID = 1L;
 
     private String ten;
     private String moTa;

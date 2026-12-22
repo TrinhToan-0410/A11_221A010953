@@ -54,7 +54,12 @@ public class MainActivity extends AppCompatActivity {
         lvMonAn = findViewById(R.id.lvMonAn);
         TextView tvTrong = findViewById(R.id.tvTrong);
  
-        taoDuLieuMau();
+        if (savedInstanceState != null && savedInstanceState.containsKey("danhSach")) {
+            danhSach.addAll((ArrayList<MonAn>) savedInstanceState.getSerializable("danhSach"));
+            locGia = savedInstanceState.getInt("locGia", 0);
+        } else {
+            taoDuLieuMau();
+        }
         adapter = new MonAnAdapter(this, hienThi);
         lvMonAn.setAdapter(adapter);
         lvMonAn.setEmptyView(tvTrong);
@@ -67,6 +72,12 @@ public class MainActivity extends AppCompatActivity {
                 hienChiTiet(hienThi.get(position)));
     }
  
+    @Override protected void onSaveInstanceState(Bundle out) {
+        out.putSerializable("danhSach", new ArrayList<>(danhSach));
+        out.putInt("locGia", locGia);
+        super.onSaveInstanceState(out);
+    }
+
     private void hienLocGia() {
         new MaterialAlertDialogBuilder(this)
                 .setTitle(R.string.loc_gia)

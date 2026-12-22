@@ -20,6 +20,8 @@ public class FunctionalTest {
    onView(withId(R.id.edtGia)).perform(replaceText("10000"),closeSoftKeyboard());
    onView(withText(R.string.luu)).perform(click());
    s.onActivity(a->assertEquals(5,((android.widget.ListView)a.findViewById(R.id.lvMonAn)).getCount()));
+   s.recreate();
+   s.onActivity(a->assertEquals(5,((android.widget.ListView)a.findViewById(R.id.lvMonAn)).getCount()));
    onData(anything()).inAdapterView(withId(R.id.lvMonAn)).atPosition(0).perform(longClick());
    onView(withText(R.string.xoa)).perform(click());
    onView(withId(android.R.id.button1)).perform(click());
